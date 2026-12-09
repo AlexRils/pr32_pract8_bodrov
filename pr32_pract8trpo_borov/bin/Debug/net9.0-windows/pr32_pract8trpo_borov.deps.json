@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "pr32_pract8trpo_borov/1.0.0": {
+        "runtime": {
+          "pr32_pract8trpo_borov.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "pr32_pract8trpo_borov/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
